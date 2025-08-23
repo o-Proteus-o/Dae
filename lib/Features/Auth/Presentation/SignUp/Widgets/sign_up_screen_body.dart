@@ -4,7 +4,6 @@ import 'package:dae/Features/Auth/Presentation/Cubits/sign_up_cubit/sign_up_cubi
 import 'package:dae/Features/Auth/Presentation/SignUp/Widgets/gender_selection.dart';
 import 'package:dae/Features/Auth/Presentation/SignUp/Widgets/role_drop_down.dart';
 import 'package:dae/Features/Auth/Presentation/SignUp/Widgets/upload_document_section.dart';
-import 'package:dae/Features/Users_role_men/Presentation/Student/male_student_screen.dart';
 import 'package:dae/Shared/Widgets/custom_pass_field.dart';
 import 'package:dae/Shared/Widgets/custom_text_field.dart';
 import 'package:dae/Shared/Widgets/enter_triger.dart';
