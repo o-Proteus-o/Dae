@@ -1,5 +1,10 @@
 # 🌙 Dae - Islamic Mentor Platform
 
+🚧 **Status:** This app is currently under development.
+
+The codebase has been removed for clarity, but a complete version is in progress. Feel free to reach out for details or collaboration opportunities.
+
+
 [![Flutter](https://img.shields.io/badge/Flutter-3.19.5-blue.svg)](https://flutter.dev)
 
 <div><img src="assets/logo/dae_logo.png" width="200" alt="App Logo"></div>
